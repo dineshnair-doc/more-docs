@@ -12,6 +12,7 @@ copyright = "Copyright &copy; 2026 Dinesh Nair"
 
 nav = [
   { "Newer Technical Documents" = "index.md" },
+  { "API Reference Doc Example" = "classics-book-picker-api-reference.md" },
 ]
 
 # extra_css = ["stylesheets/extra.css"]
