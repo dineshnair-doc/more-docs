@@ -504,4 +504,4 @@ Your GitHub repository now runs Vale on the `docs` folder whenever you open or u
 
 ??? info "How I developed this tutorial"
 
-    AI helped me with this tutorial. I ran every step on my own computer, took the screenshots, and edited the draft as I went, fixing anything that was unclear, inaccurate, or different from what I saw.
+    AI helped me with this tutorial. I used it to create a sample user guide with deliberate style problems, to edit my writing for clarity, and for technical help such as setting up the GitHub Actions workflow. I planned the structure of the tutorial, ran every step on my own computer, took the screenshots, and documented the results as I saw them.
