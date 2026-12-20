@@ -12,8 +12,9 @@ copyright = "Copyright &copy; 2026 Dinesh Nair"
 
 nav = [
   { "Newer Technical Documents" = "index.md" },
-  { "API Reference Doc Example" = "classics-book-picker-api-reference.md" },
+  { "API Doc Example 1" = "classics-book-picker-api-reference.md" },
   { "Vale in GitHub Actions" = "vale-github-actions.md" },
+  { "API Doc Example 2" = "it-service-request-api-reference.md" },
 ]
 
 # extra_css = ["stylesheets/extra.css"]
@@ -95,6 +96,7 @@ def_list = {}
 footnotes = {}
 md_in_html = {}
 toc.permalink = true
+toc.toc_depth = 3
 pymdownx.arithmatex.generic = true
 pymdownx.betterem = {}
 pymdownx.caret = {}
