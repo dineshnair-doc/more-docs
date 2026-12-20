@@ -185,8 +185,8 @@ The API key travels in the `X-API-Key` header. It does not appear in the address
 
 For every endpoint, field, and error, see the full API reference:
 
-- [API reference (Redoc)](API2refdoc/redoc.html)
-- [API reference (Scalar)](API2refdoc/scalar.html)
+- [API reference (Redoc)](API2refdoc/redoc.html){target="_blank" rel="noopener"}
+- [API reference (Scalar)](API2refdoc/scalar.html){target="_blank" rel="noopener"}
 
 ??? info "About these two references (internal note)"
 
