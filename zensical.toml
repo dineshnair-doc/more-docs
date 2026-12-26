@@ -15,6 +15,7 @@ nav = [
   { "API Doc Example 1" = "classics-book-picker-api-reference.md" },
   { "Vale in GitHub Actions" = "vale-github-actions.md" },
   { "API Doc Example 2" = "it-service-request-api-reference.md" },
+  { "API Doc Example 3" = "shipping-api-guide.md" },
 ]
 
 # extra_css = ["stylesheets/extra.css"]
